@@ -1,0 +1,28 @@
+{
+  "name": "gpu-table",
+  "version": "0.1.0",
+  "description": "Headless, WebGPU-accelerated tabular data manipulation library",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "bench": "node bench/run.js",
+    "bench:small": "node bench/run.js --rows 100000 --runs 5",
+    "build": "node scripts/build.js",
+    "size": "node scripts/build.js"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.2",
+    "@testing-library/user-event": "^14.6.1",
+    "esbuild": "^0.27.4",
+    "jsdom": "^29.0.1",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "vitest": "^3.1.4"
+  }
+}
